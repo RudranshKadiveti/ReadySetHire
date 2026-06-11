@@ -209,7 +209,7 @@ A hybrid scoring system ensures accuracy:
 
 ## 👥 Team
 
-- 2 Developers (scalable team structure)  
+- 3 Developers (scalable team structure)  
 - Designed as a long-term, high-impact system  
 
 ---
